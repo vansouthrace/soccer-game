@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kampung Derby — 2D Soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1f14; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: min(100vw, 133.333vh); aspect-ratio: 8 / 5; }
+  canvas { display: block; width: 100%; height: 100%; image-rendering: auto; }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: -1.6em; text-align: center;
+    color: #9fc3a8; font: 13px/1.4 system-ui, sans-serif; letter-spacing: .02em;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <noscript><p style="color:#fff;font-family:system-ui">This game needs JavaScript.</p></noscript>
+  <div id="hint">WASD / arrows move &middot; Space shoot &middot; Click pass / shoot toward cursor &middot; Shift sprint &middot; P pause &middot; R restart &middot; M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
